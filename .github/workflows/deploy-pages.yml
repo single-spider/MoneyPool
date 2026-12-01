@@ -55,7 +55,7 @@ jobs:
       - uses: actions/configure-pages@v5
       - name: Publish verified demo
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
   prepare-branch:
     # If Actions publishing is unavailable, prepare a static branch for owner selection.
     if: ${{ always() && needs.build.result == 'success' && needs.deploy.result == 'failure' && github.ref == 'refs/heads/main' }}
